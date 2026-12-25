@@ -2,6 +2,8 @@
 
 Team Hydra's system for the IndoML Datathon 2026, Track 2 (noise event removal on Vaani speech).
 
+**Winner — IndoML Datathon 2026, Track 2.** 1st on the final Phase 2 leaderboard. Presented at IIT Kharagpur, December 2026.
+
 Final Phase 2 entry `p2_44_soupmwer`: **Combined 19.8973** (SI-SDR 15.7934 dB on the synthetic clips; ΔWER +11.66 pp synthetic, +0.54 pp natural, +4.1039 pp pooled). The organisers' ASR audit passed.
 
 Every clip goes through the same pipeline. There is no clip classifier or router, no natural/synthetic branch, no pass-through and no template, noise-dictionary or correlation matching.
